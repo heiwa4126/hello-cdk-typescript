@@ -12,9 +12,10 @@
 		"deploy": "cdk deploy",
 		"diff": "cdk diff",
 		"destroy": "cdk destroy",
-		"format": "oxfmt",
-		"lint": "oxlint",
-		"check": "oxfmt && oxlint --fix"
+		"format": "bun fmt",
+		"lint": "bun check --no-script",
+		"check": "bun fmt && bun check --no-script",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"dependencies": {
 		"aws-cdk-lib": "2.278.0",
