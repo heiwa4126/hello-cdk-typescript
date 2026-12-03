@@ -12,6 +12,7 @@
 		"deploy": "cdk deploy",
 		"diff": "cdk diff",
 		"destroy": "cdk destroy",
+		"test": "bun test",
 		"format": "bun fmt",
 		"lint": "bun check --no-script",
 		"check": "bun fmt && bun check --no-script",
@@ -25,7 +26,6 @@
 	"devDependencies": {
 		"@types/node": "26.6.7",
 		"aws-cdk": "2.1149.0",
-		"esbuild": "^0.28.2",
-		"tsx": "^4.23.15"
+		"esbuild": "^0.28.2"
 	}
 }
